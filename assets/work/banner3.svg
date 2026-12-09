@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0b14"/><stop offset="1" stop-color="#1f2a3a"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <text x="60" y="600" font-family="monospace" font-size="48" fill="#c4f542">Agency OS</text>
+  <text x="60" y="645" font-family="monospace" font-size="22" fill="#6fe3ff">Internal platform · in dev</text>
+</svg>

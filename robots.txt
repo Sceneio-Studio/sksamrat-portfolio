@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sksamrat.github.io/sitemap.xml
