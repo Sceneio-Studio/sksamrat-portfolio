@@ -3,7 +3,7 @@
 // session) and falls back to data/github.json when the API is unreachable or
 // rate limited, so the list never renders empty.
 
-import { SITE } from "./site-data.js?v=202612091830";
+import { SITE } from "./site-data.js?v=202612091847";
 
 const USER = SITE.github.user;
 const API = "https://api.github.com";

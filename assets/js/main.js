@@ -1,10 +1,10 @@
-import { SITE } from "./site-data.js?v=202612091830";
-import { initField } from "./field.js?v=202612091830";
-import { initPortrait } from "./portrait.js?v=202612091830";
-import { initCursor } from "./cursor.js?v=202612091830";
-import { initGitHub } from "./github.js?v=202612091830";
-import { initGrim } from "./mascot.js?v=202612091830";
-import { initName } from "./name.js?v=202612091830";
+import { SITE } from "./site-data.js?v=202612091847";
+import { initField } from "./field.js?v=202612091847";
+import { initPortrait } from "./portrait.js?v=202612091847";
+import { initCursor } from "./cursor.js?v=202612091847";
+import { initGitHub } from "./github.js?v=202612091847";
+import { initGrim } from "./mascot.js?v=202612091847";
+import { initName } from "./name.js?v=202612091847";
 
 window.__booted = true;
 
@@ -715,7 +715,7 @@ function initHeroScroll() {
   if (!hasGsap || reduced) return;
   gsap.matchMedia().add("(min-width: 1024px) and (min-height: 621px)", () => {
     const st = { trigger: ".hero", start: "top top", end: "bottom top", scrub: true };
-    gsap.to(".portrait", { yPercent: 10, scale: 0.92, ease: "none", scrollTrigger: st });
+    gsap.to(".portrait", { yPercent: -6, scale: 1.15, ease: "none", scrollTrigger: st });
     gsap.to(".hero__id", { yPercent: -40, opacity: 0.2, ease: "none", scrollTrigger: st });
     gsap.to(".hero__pitch", { yPercent: -60, opacity: 0, ease: "none", scrollTrigger: st });
     gsap.to(".hero__marquee", { yPercent: -60, ease: "none", scrollTrigger: st });
@@ -748,7 +748,7 @@ function initFooterWord() {
     async ([e]) => {
       if (!e.isIntersecting) return;
       io.disconnect();
-      const { initPit } = await import("./pit.js?v=202612091830");
+      const { initPit } = await import("./pit.js?v=202612091847");
       initPit(root, { reduced });
     },
     { rootMargin: "600px 0px" }
