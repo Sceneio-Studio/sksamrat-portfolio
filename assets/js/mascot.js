@@ -6,7 +6,7 @@
 // reacts to the ball pit, and dozes off if nobody's around. He never covers
 // content on small screens and can be hidden for the visit.
 
-import { SITE } from "./site-data.js?v=202612091914";
+import { SITE } from "./site-data.js?v=202612091917";
 
 const M = SITE.mascot || {}; // null when the mascot is turned off
 const EMAIL = SITE.email;

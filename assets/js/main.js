@@ -1,10 +1,10 @@
-import { SITE } from "./site-data.js?v=202612091914";
-import { initField } from "./field.js?v=202612091914";
-import { initPortrait } from "./portrait.js?v=202612091914";
-import { initCursor } from "./cursor.js?v=202612091914";
-import { initGitHub } from "./github.js?v=202612091914";
-import { initGrim } from "./mascot.js?v=202612091914";
-import { initName } from "./name.js?v=202612091914";
+import { SITE } from "./site-data.js?v=202612091917";
+import { initField } from "./field.js?v=202612091917";
+import { initPortrait } from "./portrait.js?v=202612091917";
+import { initCursor } from "./cursor.js?v=202612091917";
+import { initGitHub } from "./github.js?v=202612091917";
+import { initGrim } from "./mascot.js?v=202612091917";
+import { initName } from "./name.js?v=202612091917";
 
 window.__booted = true;
 
@@ -23,7 +23,7 @@ const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 /* ---------- Smooth scroll & anchors ---------- */
 
 let lenis = null;
-if (!reduced && Lenis) {
+if (false && !reduced && Lenis) {
   lenis = new Lenis({ lerp: 0.1, smoothWheel: true });
   if (hasGsap) {
     lenis.on("scroll", ScrollTrigger.update);
@@ -748,7 +748,7 @@ function initFooterWord() {
     async ([e]) => {
       if (!e.isIntersecting) return;
       io.disconnect();
-      const { initPit } = await import("./pit.js?v=202612091914");
+      const { initPit } = await import("./pit.js?v=202612091917");
       initPit(root, { reduced });
     },
     { rootMargin: "600px 0px" }
