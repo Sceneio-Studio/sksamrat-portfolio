@@ -1,10 +1,10 @@
-import { SITE } from "./site-data.js?v=202612091847";
-import { initField } from "./field.js?v=202612091847";
-import { initPortrait } from "./portrait.js?v=202612091847";
-import { initCursor } from "./cursor.js?v=202612091847";
-import { initGitHub } from "./github.js?v=202612091847";
-import { initGrim } from "./mascot.js?v=202612091847";
-import { initName } from "./name.js?v=202612091847";
+import { SITE } from "./site-data.js?v=202612091901";
+import { initField } from "./field.js?v=202612091901";
+import { initPortrait } from "./portrait.js?v=202612091901";
+import { initCursor } from "./cursor.js?v=202612091901";
+import { initGitHub } from "./github.js?v=202612091901";
+import { initGrim } from "./mascot.js?v=202612091901";
+import { initName } from "./name.js?v=202612091901";
 
 window.__booted = true;
 
@@ -748,7 +748,7 @@ function initFooterWord() {
     async ([e]) => {
       if (!e.isIntersecting) return;
       io.disconnect();
-      const { initPit } = await import("./pit.js?v=202612091847");
+      const { initPit } = await import("./pit.js?v=202612091901");
       initPit(root, { reduced });
     },
     { rootMargin: "600px 0px" }
