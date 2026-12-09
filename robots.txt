@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sksamrat.github.io/sitemap.xml
+Sitemap: https://Sceneio-Studio.github.io/sksamrat-portfolio/sitemap.xml
