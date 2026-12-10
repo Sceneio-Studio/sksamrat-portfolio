@@ -879,6 +879,26 @@ async function intro() {
   if (fine && titleEl) titleEl.parentElement.addEventListener("pointerenter", () => scramble(titleEl, 0.7));
 }
 
+/* ---------- Image parallax ---------- */
+
+(function parallaxImages() {
+  if (!hasGsap || reduced) return;
+  $$("[data-parallax] img").forEach((img) => {
+    const box = img.closest("[data-parallax]");
+    if (!box) return;
+    gsap.fromTo(
+      img,
+      { yPercent: -7, scale: 1.16 },
+      {
+        yPercent: 7,
+        scale: 1.16,
+        ease: "none",
+        scrollTrigger: { trigger: box, start: "top bottom", end: "bottom top", scrub: true },
+      }
+    );
+  });
+})();
+
 intro().then(() => hasGsap && ScrollTrigger.refresh());
 if (SITE.github?.user) initGitHub().then(() => hasGsap && ScrollTrigger.refresh());
 window.addEventListener("load", () => hasGsap && ScrollTrigger.refresh());

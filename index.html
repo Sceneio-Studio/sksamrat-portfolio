@@ -33,7 +33,7 @@
     <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
     <link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/img/portrait.png" as="image" fetchpriority="high" />
-    <link rel="stylesheet" href="assets/css/main.css?v=202612091917" />
+    <link rel="stylesheet" href="assets/css/main.css?v=202612101045" />
     <style>:root { --name-fit: 1.000; --alias-fit: 0.938; --contact-fit: 1.000; }</style>
     <script>
       document.documentElement.classList.replace("no-js", "js");
@@ -265,12 +265,23 @@
 
           <div class="about__grid">
 
+            <figure class="about__photo" data-clip data-parallax>
+              <div class="about__photo-inner">
+                <img src="assets/work/editorial.webp" width="700" height="942" loading="lazy" alt="Studio still life: a ceramic cup, folded paper and a bronze rod in soft daylight" />
+              </div>
+              <figcaption><span>Studio, Tumakuru</span><span>2026</span></figcaption>
+            </figure>
+
             <div class="about__copy">
               <p data-reveal>Originally from West Bengal and now based in Tumakuru, Karnataka, I work in digital marketing at Shridevi while building Sceneio — an independent creative digital studio — on the side. The work spans web, marketing, video, branding and AI automation, because the problems clients bring are rarely single-discipline.</p>
               <p data-reveal>Sceneio is deliberately small: the person who designs the work also builds it, writes the copy structure and answers the email. Nothing gets lost between a pitch and a deliverable. I state prices, timelines and revision counts in writing, and I say no when a request is not realistic.</p>
               <p data-reveal class="about__sign">Speaks English, Bengali, Hindi and Kannada.</p>
             </div>
           </div>
+
+          <figure class="about__band" data-reveal data-parallax>
+            <img src="assets/work/atelier.webp" width="1400" height="600" loading="lazy" alt="The Sceneio studio desk with rolled paper, a cup and daylight from a tall window" />
+          </figure>
         </div>
       </section>
 
@@ -351,14 +362,14 @@
           <header class="section-head">
             <p class="label">Selected work</p>
             <h2 id="work-title" class="h2" data-split>Stuff I've shipped.</h2>
-            <p class="section-head__aside" data-reveal>Every preview is the real thing: the project's own banner or its live app.</p>
+            <p class="section-head__aside" data-reveal>Every preview is a real frame from the project: its own photographs, its site, or its live app.</p>
           </header>
 
           <div class="projects" data-projects>
             <article class="project" style="--accent: #9b7bff" data-project>
               <div class="project__media">
-                <a class="shot" href="https://thegrinbakehouse.in" target="_blank" rel="noopener" data-cursor="Open live" data-cursor-mode="media" aria-label="Open live: The Grin Bake House" data-shot>
-                  <img class="is-active" src="assets/work/banner1.svg" width="1200" height="675" loading="lazy" alt="The Grin Bake House banner" />
+                <a class="shot" href="https://www.thegrinbakehouse.in" target="_blank" rel="noopener" data-cursor="Open live" data-cursor-mode="media" aria-label="Open live: The Grin Bake House" data-shot>
+                  <img class="is-active" src="assets/work/grin.webp" width="900" height="1201" loading="lazy" alt="The Grin Bake House storefront lit up at night" style="object-position: 50% 16%" />
                 </a>
                 <div class="shot__bar">
                   <span class="shot__url">thegrinbakehouse.in</span>
@@ -385,8 +396,8 @@
 
             <article class="project" style="--accent: #ff8ad8" data-project>
               <div class="project__media">
-                <a class="shot" href="https://github.com/Sceneio-Studio" target="_blank" rel="noopener" data-cursor="View source" data-cursor-mode="media" aria-label="View source: Dialogues Cafe" data-shot>
-                  <img class="is-active" src="assets/work/banner2.svg" width="1200" height="675" loading="lazy" alt="Dialogues Cafe banner" />
+                <a class="shot" href="https://sceneio.pages.dev/work/dialogues-cafe" target="_blank" rel="noopener" data-cursor="View concept" data-cursor-mode="media" aria-label="View concept: Dialogues Cafe" data-shot>
+                  <img class="is-active" src="assets/work/dialogues.webp" width="1100" height="825" loading="lazy" alt="Sunny cafe interior with a painted mural, wood chairs and plants" />
                 </a>
                 <div class="shot__bar">
                   <span class="shot__url">concept · not commissioned</span>
@@ -405,7 +416,35 @@
                   <p class="project__stack">Static HTML / CSS / JSON content spec</p>
                   <p class="project__note">Built, not published</p>
                   <p class="project__links">
-                    <a class="arrow-link arrow-link--accent" href="https://github.com/Sceneio-Studio" target="_blank" rel="noopener"><span data-roll>Source</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                    <a class="arrow-link arrow-link--accent" href="https://sceneio.pages.dev/work/dialogues-cafe" target="_blank" rel="noopener"><span data-roll>View concept</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="project" style="--accent: #f2c14e" data-project>
+              <div class="project__media">
+                <a class="shot" href="https://tumkur-fashion-week.pages.dev" target="_blank" rel="noopener" data-cursor="Open live" data-cursor-mode="media" aria-label="Open live: Tumkur Fashion Week" data-shot>
+                  <img class="is-active" src="assets/work/tfw.webp" width="900" height="1200" loading="lazy" alt="A model walks the Tumkur Fashion Week runway in a pink gown" style="object-position: 50% 30%" />
+                </a>
+                <div class="shot__bar">
+                  <span class="shot__url">tumkur-fashion-week.pages.dev</span>
+                </div>
+              </div>
+              <div class="project__body">
+                <div class="project__head">
+                  <span class="project__no">03</span>
+                  <h3 class="project__title" data-split>Tumkur Fashion Week</h3>
+                </div>
+                <div class="project__text">
+                  <p class="project__tag">The runway platform for Tumakuru's own fashion week.</p>
+                  <p class="project__desc">Shows, model auditions, ramp training, pageants and awards — founded and directed by Arpitha Dev. A site built to carry a real event, its schedule and its story.</p>
+                </div>
+                <div class="project__side">
+                  <p class="project__stack">Next.js / Tailwind CSS / Cloudflare Pages</p>
+                  <p class="project__note">Live · client work</p>
+                  <p class="project__links">
+                    <a class="arrow-link arrow-link--accent" href="https://tumkur-fashion-week.pages.dev" target="_blank" rel="noopener"><span data-roll>Live site</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
                   </p>
                 </div>
               </div>
@@ -414,7 +453,7 @@
             <article class="project" style="--accent: #6fe3ff" data-project>
               <div class="project__media">
                 <a class="shot" href="https://github.com/Sceneio-Studio" target="_blank" rel="noopener" data-cursor="View source" data-cursor-mode="media" aria-label="View source: Agency OS" data-shot>
-                  <img class="is-active" src="assets/work/banner3.svg" width="1200" height="675" loading="lazy" alt="Agency OS banner" />
+                  <img class="is-active" src="assets/work/agency.webp" width="1000" height="744" loading="lazy" alt="Abstract steel blocks balanced on a pale plinth in soft studio light" style="object-position: 50% 42%" />
                 </a>
                 <div class="shot__bar">
                   <span class="shot__url">internal · in development</span>
@@ -422,7 +461,7 @@
               </div>
               <div class="project__body">
                 <div class="project__head">
-                  <span class="project__no">03</span>
+                  <span class="project__no">04</span>
                   <h3 class="project__title" data-split>Agency OS</h3>
                 </div>
                 <div class="project__text">
@@ -438,6 +477,34 @@
                 </div>
               </div>
             </article>
+
+            <article class="project" style="--accent: #c99a6b" data-project>
+              <div class="project__media">
+                <a class="shot" href="https://sceneio.pages.dev/work/the-craftery-by-subko" target="_blank" rel="noopener" data-cursor="View concept" data-cursor-mode="media" aria-label="View concept: The Craftery by Subko" data-shot>
+                  <img class="is-active" src="assets/work/craftery.webp" width="1100" height="825" loading="lazy" alt="Warm cafe counter with an espresso machine, ceramics and dried flowers" />
+                </a>
+                <div class="shot__bar">
+                  <span class="shot__url">concept · not deployed</span>
+                </div>
+              </div>
+              <div class="project__body">
+                <div class="project__head">
+                  <span class="project__no">05</span>
+                  <h3 class="project__title" data-split>The Craftery</h3>
+                </div>
+                <div class="project__text">
+                  <p class="project__tag">Two concept directions for a specialty coffee and bakehouse.</p>
+                  <p class="project__desc">The same structure, two different visual identities — built as an independent study for The Craftery by Subko, and labelled honestly as a concept.</p>
+                </div>
+                <div class="project__side">
+                  <p class="project__stack">Next.js / Tailwind CSS</p>
+                  <p class="project__note">Concept · not deployed</p>
+                  <p class="project__links">
+                    <a class="arrow-link arrow-link--accent" href="https://sceneio.pages.dev/work/the-craftery-by-subko" target="_blank" rel="noopener"><span data-roll>View concept</span><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></a>
+                  </p>
+                </div>
+              </div>
+            </article>
           </div>
 
           <div class="more">
@@ -445,7 +512,7 @@
             <ul class="more__grid">
               <li class="mini" data-reveal>
                 <a href="https://github.com/Sceneio-Studio" target="_blank" rel="noopener" data-cursor="View source" data-cursor-mode="media">
-                  <span class="mini__img"><img src="assets/work/banner3.svg" width="1200" height="675" loading="lazy" alt="Cafe Demo Factory banner" /></span>
+                  <span class="mini__img"><img src="assets/work/dialogues.webp" width="1100" height="825" loading="lazy" alt="Cafe Demo Factory: a sunny cafe interior with a mural and plants" /></span>
                   <span class="mini__title">Cafe Demo Factory <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></span>
                   <span class="mini__desc">A static cafe website generator that turns a JSON content spec into a complete site.</span>
                   <span class="mini__lang">Internal tool / Node</span>
@@ -453,7 +520,7 @@
               </li>
               <li class="mini" data-reveal>
                 <a href="https://sceneio-studio.pages.dev" target="_blank" rel="noopener" data-cursor="View source" data-cursor-mode="media">
-                  <span class="mini__img"><img src="assets/work/banner2.svg" width="1200" height="675" loading="lazy" alt="Sceneio identity banner" /></span>
+                  <span class="mini__img"><img src="assets/work/atelier.webp" width="1400" height="600" loading="lazy" alt="The Sceneio studio desk in daylight" /></span>
                   <span class="mini__title">Sceneio identity <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur" /></svg></span>
                   <span class="mini__desc">The studio's own brand system: ivory paper, near-black ink, one muted bronze accent.</span>
                   <span class="mini__lang">Brand system</span>
@@ -672,7 +739,7 @@
     <script src="assets/vendor/ScrollTrigger.min.js?v=202612091917" defer></script>
     <script src="assets/vendor/SplitText.min.js?v=202612091917" defer></script>
     <script src="assets/vendor/lenis.min.js?v=202612091917" defer></script>
-    <script type="module" src="assets/js/main.js?v=202612100101"></script>
+    <script type="module" src="assets/js/main.js?v=202612101045"></script>
     <script type="module" src="assets/vendor/usal.min.js?v=202612091917"></script>
   </body>
 </html>
