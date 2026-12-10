@@ -8,6 +8,13 @@ import { initName } from "./name.js?v=202612091917";
 
 window.__booted = true;
 
+// Always start a fresh load/refresh at the top of the page.
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+const forceTop = () => window.scrollTo(0, 0);
+forceTop();
+window.addEventListener("load", forceTop);
+window.addEventListener("pageshow", (e) => { if (e.persisted) forceTop(); });
+
 const html = document.documentElement;
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
